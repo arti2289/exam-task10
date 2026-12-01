@@ -53,7 +53,7 @@ def index():
             <input type="text" id="weight" name="weight" value="{weight_input}" placeholder="Наприклад, 2.5" required>
             <button type="submit">Розрахувати</button>
         </form>
-        {f'<p style="color: green;"><strong>Вартість перевезення: {result} грн</strong></p>' if result is not None else ''}
+        {f'<p style="color: green;"><strong>Вартість перевезення:*****  {result} грн</strong></p>' if result is not None else ''}
         {f'<p style="color: red;"><strong>Помилка: {error}</strong></p>' if error else ''}
     </body>
     </html>
